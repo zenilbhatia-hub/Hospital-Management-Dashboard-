@@ -12,10 +12,6 @@ This project presents an interactive Hospital Management Dashboard built using S
 - Data Visualization
 - Data Analysis
 
-## Dashboard Preview
-
-![Hospital Management Dashboard](Dashboard_Screenshot.png)
-
 ## Key Insights
 
 - Total Doctors
